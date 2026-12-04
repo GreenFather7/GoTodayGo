@@ -315,5 +315,16 @@
     "source_url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:1.1.2/",
     "theme": "внутренний мир",
     "photo": "media/departing-train.jpg"
+  },
+  {
+    "title": "Свой почерк",
+    "text": "Оставайся собой. Никому не подражай.",
+    "original": "Insist on yourself; never imitate.",
+    "author": "Ральф Уолдо Эмерсон",
+    "work": "Self-Reliance",
+    "source_url": "https://github.com/standardebooks/ralph-waldo-emerson_essays/blob/f548b7063f2efaabd86b9f809d22f893e561aa10/src/epub/text/self-reliance.xhtml#L104",
+    "photo": "media/pinched-clay-bowl.jpg",
+    "theme": "уверенность в своих силах",
+    "group": "philosophy"
   }
 ]
