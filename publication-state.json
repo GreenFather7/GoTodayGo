@@ -665,6 +665,20 @@
       "published_at": "2026-12-04T07:20:24Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "заметить добро",
+      "title_digest": "8acf4a183799ed3792d17886d386436735706a08e1427423e1eb8dae6668d5ae",
+      "text_key": "чем человек умнее и добрее тем больше он замечает добра в людях",
+      "text_digest": "4024ebb30cded8715d570a832da4dfd743e942e5244f20b2e55398253faff292",
+      "photo_sha256": "670fd2a8938063c9e4216f5e553460b4995079d0d893bcae32f677107a371dd2",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L8126-L8137",
+      "author": "Блез Паскаль",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "e876cdb10867b46546e1a326242ad0b1",
+      "run_id": "47314691011",
+      "slot": 166331,
+      "status": "reserved"
     }
   ]
 }
