@@ -627,6 +627,21 @@
       "published_at": "2026-11-27T19:35:39Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "свой почерк",
+      "title_digest": "8d48f24d8d02a777e2f7f3dbd87dece1afb850cba36e3063dc0a12f2721d9672",
+      "text_key": "оставайся собой никому не подражай",
+      "text_digest": "71d256d43ef80964ac69fc77176457c0f9064d499b049a2514c464993795be3e",
+      "original_digest": "cdfc4a6ee4ce493b0a6de45f7a619a13a54a37b681c6f37cf8d9d46f925d9d5f",
+      "photo_sha256": "f3f97560dd471a9142be3ac0a449d680bd9f9681d7416fd5daeb3b4b9a4831b8",
+      "source_url": "https://github.com/standardebooks/ralph-waldo-emerson_essays/blob/f548b7063f2efaabd86b9f809d22f893e561aa10/src/epub/text/self-reliance.xhtml#L104",
+      "author": "Ральф Уолдо Эмерсон",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "30194bbca89581d8f203127c96db7216",
+      "run_id": "47282805565",
+      "slot": 166329,
+      "status": "reserved"
     }
   ]
 }
