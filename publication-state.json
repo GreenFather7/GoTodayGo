@@ -739,6 +739,21 @@
       "published_at": "2026-12-04T19:23:36Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "десятки повторений",
+      "title_digest": "a0c551efd3b9c4582dd306da9fb338e5d1cf2701b92b612ce4498ca73c4b90a9",
+      "text_key": "но чем больше тренируешься тем чаще добиваешься успеха",
+      "text_digest": "1f38559ef2e34005916a7dec3dd971c54a4154632f262c1319ea59d0f7435291",
+      "original_digest": "416cbb6c5ec3d9b56460fcf532d9a992586273b76d8d79318ede7571dbe76f8f",
+      "photo_sha256": "6f29a43281355f8ee59db5dad5bc5397aa89851d9f6a5351ce205e9e86d70286",
+      "source_url": "https://github.com/GITenberg/The-Complete-Golfer_28107/blob/master/28107.txt",
+      "author": "Гарри Вардон",
+      "theme": "настойчивость",
+      "reservation_id": "94bef6d8d56e9b599b97400cacc78535",
+      "run_id": "47437613757",
+      "slot": 166335,
+      "status": "reserved"
     }
   ]
 }
