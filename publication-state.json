@@ -646,6 +646,21 @@
       "published_at": "2026-12-04T06:38:01Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "сани собраны",
+      "title_digest": "aa553d5ed75ec6eb47b3c3ed2f3ce30c6fd3e48fb6ca35caf1bd97bd9727cbde",
+      "text_key": "победа ждет того у кого все в порядке люди называют это везением",
+      "text_digest": "6aa9a6e49d4023c77bbe09ab04dda51ad9d45275c3edab1ebfc07d1930947cbc",
+      "original_digest": "49ca780a341bdd0f7123657afe44861d5a680a882417b3f1c692b2b8c4bc940d",
+      "photo_sha256": "5d35d391c7b96c9e7376a33eaccb498e33ed2bd80f9405216be95d4f0cb4106d",
+      "source_url": "https://coolantarctica.com/Antarctica%20fact%20file/History/The_South_Pole/south_pole_amundsen_chapter9.php",
+      "author": "Руаль Амундсен",
+      "theme": "подготовка",
+      "reservation_id": "ef20e169523774d76fdcf79979d64c9b",
+      "run_id": "47288364151",
+      "slot": 166330,
+      "status": "reserved"
     }
   ]
 }
