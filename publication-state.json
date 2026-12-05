@@ -776,6 +776,21 @@
       "published_at": "2026-12-05T01:18:23Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "выдержать паузу",
+      "title_digest": "5dc0c233935191b6f8560f302e8174056a8117e83ee35b3f839c799de79a4edd",
+      "text_key": "первое чему нужно научиться сохранять самообладание при любых обстоятельствах",
+      "text_digest": "bccdd2382f164d35a6a21239d730ff0aa4636c8cdfe3bdfbd2f5d26d2f984f05",
+      "original_digest": "3ab0cfce740d57e4d97f26362bec76b240aff62a8b0a276373371f55972cccc3",
+      "photo_sha256": "8baf88c971ff25bba42dc2f47d9bf653f8ac4d70968f1267f7bc40cd9f5ad742",
+      "source_url": "https://github.com/GITenberg/The-Art-of-Lawn-Tennis_1451/blob/master/1451.txt",
+      "author": "Билл Тилден",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "d0445357c274ac13be88b2642882dd9a",
+      "run_id": "47477906691",
+      "slot": 166337,
+      "status": "reserved"
     }
   ]
 }
