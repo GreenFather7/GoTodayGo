@@ -795,6 +795,20 @@
       "published_at": "2026-12-05T04:18:25Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "пора отплывать",
+      "title_digest": "ea3bede96dcf2bd892d152d86ff01b2972379ffd08701b8f6b59e0a748d92090",
+      "text_key": "не тратьте свою жизнь в сомнениях и страхах",
+      "text_digest": "13cd78d94ade365799b4d881e4380923577976eb8771cd97b1d47be78f8b7c7c",
+      "photo_sha256": "61c1f2ea7b879fadce6db45111976ff11dd7f87ef7522dd905b0253615aac37a",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v44_003_390_Na_kazhdyj_den_Chast_vtoraja.xml#L18104-L18115",
+      "author": "Ральф Уолдо Эмерсон",
+      "theme": "смелость",
+      "reservation_id": "e1f629b27e56e243c500225261be54ac",
+      "run_id": "47493342462",
+      "slot": 166338,
+      "status": "reserved"
     }
   ]
 }
