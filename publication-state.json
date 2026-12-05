@@ -813,6 +813,21 @@
       "published_at": "2026-12-05T07:18:19Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "от бортика до бортика",
+      "title_digest": "3e0d339a372256f526015d51c2db38db8ce8397b4dbffd268998288c7c846053",
+      "text_key": "просто расслабься и тренируйся каждый день и ты сдашь зачет по плаванию",
+      "text_digest": "aedadae2070913192b8b6312be7421b618c487541c8900b3ab83e765600c3e35",
+      "original_digest": "bf31126176987ed04df5c20be11fee519a691a39c3706717dffe71bd7fbea5b4",
+      "photo_sha256": "34d35f427cff4d23e5552c6723e415c534ceb72e43e0cf065d82473fd66ab1a3",
+      "source_url": "https://www.theplayerstribune.com/articles/letter-to-my-younger-self-david-robinson",
+      "author": "Дэвид Робинсон",
+      "theme": "настойчивость",
+      "reservation_id": "93caa2699ac590a44c098170dae902d3",
+      "run_id": "47509030325",
+      "slot": 166339,
+      "status": "reserved"
     }
   ]
 }
