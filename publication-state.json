@@ -850,6 +850,21 @@
       "published_at": "2026-12-05T13:20:32Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "на одной дистанции",
+      "title_digest": "6a7039de3b40935f7aaf5cef3cbe9fe62018a67d0ba5162429eb0f30347398c2",
+      "text_key": "без доверия далеко со спортсменом не уйдешь",
+      "text_digest": "bf096c6b11c9404a8d9942ad69f6574e183b217a34ca5271bd8b40172f34d2ee",
+      "original_digest": "df7af9402a64e1c3754a005318f7c8062742729cb8af7a1ee759aab4aaae05ed",
+      "photo_sha256": "e0dd0e1eafa8e18db27dd6bb883042067603c4654df9f46dfc9d3335b6ee221c",
+      "source_url": "https://worldathletics.org/news/feature/patrick-sang-distance-running-coach-kenya-kipchoge-kamworor-kipyegon",
+      "author": "Патрик Санг",
+      "theme": "доверие",
+      "reservation_id": "86770db7be744c296235e409a5110fa8",
+      "run_id": "47541492780",
+      "slot": 166341,
+      "status": "reserved"
     }
   ]
 }
