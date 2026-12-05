@@ -832,6 +832,20 @@
       "published_at": "2026-12-05T10:22:35Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "осталось неизвестное",
+      "title_digest": "160c5059098207f0953b29313e0492140126897f55e9fe80a55e03a6088c2b3a",
+      "text_key": "последний шаг разума в признании того что есть бесконечное количество вещей превосходящих его",
+      "text_digest": "c3a18a02d99747f61c8736bdd51916cdabc195a3a0ba09e2d5a60f6383567b17",
+      "photo_sha256": "fc58370ae983829b340344bcdeae2f5408b2905cc61626d480d9906dd4b4cb3e",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v44_003_390_Na_kazhdyj_den_Chast_vtoraja.xml#L17913-L17924",
+      "author": "Блез Паскаль",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "3e2c56b7fc4c86c54065ad97af31bce0",
+      "run_id": "47524448753",
+      "slot": 166340,
+      "status": "reserved"
     }
   ]
 }
