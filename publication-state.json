@@ -869,6 +869,20 @@
       "published_at": "2026-12-05T16:21:12Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "добро тоже требует практики",
+      "title_digest": "7a1e0c885543e3001475b25724184aca12107880a075c8c4cdf8637a4a7bdd64",
+      "text_key": "человек должен развивать свои задатки к добру",
+      "text_digest": "f0884143db7a2c3583fed3c4b8cc6547588fe67426c6b6e91b1b9916da7b34ce",
+      "photo_sha256": "5d3162c83ab19211669617a9f8a97cc019b3ad7382994883e4358c902d9652f5",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L14953-L14964",
+      "author": "Иммануил Кант",
+      "theme": "настойчивость",
+      "reservation_id": "59eed4dd70d3be8fcb807d666d296b3d",
+      "run_id": "47558788740",
+      "slot": 166342,
+      "status": "reserved"
     }
   ]
 }
