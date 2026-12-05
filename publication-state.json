@@ -887,6 +887,21 @@
       "published_at": "2026-12-05T19:18:23Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "до первой детали",
+      "title_digest": "8f21c8fc011ae32e60974be5dd60932e711db060fdbcb1b4832f33ae1209dea3",
+      "text_key": "я делаю чертеж и прорабатываю на нем каждую деталь прежде чем начать сборку",
+      "text_digest": "807fd09607bddd6b738de2ab6a0b18a76cb03faa8c9b4ca28f22758adc860f58",
+      "original_digest": "a483e62b91a91e96123e20896c8a3f438a15573fc90f83c26118eba6332383e1",
+      "photo_sha256": "c0ff625fa343289277b62a713768a0602a79720db8382c03ef799b9b8b45b9dc",
+      "source_url": "https://github.com/GITenberg/My-Life-and-Work_7213/blob/master/7213.txt",
+      "author": "Генри Форд",
+      "theme": "первый шаг",
+      "reservation_id": "1300646f2b479e172d3652da09ac0c18",
+      "run_id": "47576369518",
+      "slot": 166343,
+      "status": "reserved"
     }
   ]
 }
