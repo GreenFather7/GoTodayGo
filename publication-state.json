@@ -758,6 +758,20 @@
       "published_at": "2026-12-04T22:23:11Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "от одного камня",
+      "title_digest": "1401f1c49dd458c5d2833b8cfe487c95cdf63161863c5c37e196f107f55867da",
+      "text_key": "все море изменяется от одного камня",
+      "text_digest": "e47922f17de26dc063f86f05a8758500014dc5b18461f8eb30ae71b66a410fdb",
+      "photo_sha256": "03b79d974a98b9bdbaefd8e637181e96e84e38d945cd75c3fc1d03b5438a8452",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v45_013_496_Put_zhizni.xml#L14933-L14944",
+      "author": "Блез Паскаль",
+      "theme": "первый шаг",
+      "reservation_id": "06d4b1f064a2f0b76edb60abe2c46787",
+      "run_id": "47460424804",
+      "slot": 166336,
+      "status": "reserved"
     }
   ]
 }
