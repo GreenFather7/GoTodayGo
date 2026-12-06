@@ -924,6 +924,20 @@
       "published_at": "2026-12-06T07:58:15Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "дело каждого дня",
+      "title_digest": "23f129a0ce1efecd91ef69891399b94b38070eb50f7fe36a8f7869e735d8a1fd",
+      "text_key": "добродетель человека измеряется не необыкновенными подвигами а его ежедневным усилием",
+      "text_digest": "5ccda164c7c9228a5d2c8854de1b809aabb5a8af7796acc0d39abe1bfdde1485",
+      "photo_sha256": "eb28fd8ca11d499cab2f7a06ef846f433c4d52ac5b55021df16ccbe5a82d408f",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L14913-L14924",
+      "author": "Блез Паскаль",
+      "theme": "настойчивость",
+      "reservation_id": "a807ae30e4b1bab66cb3fbca1bb901cb",
+      "run_id": "47675107837",
+      "slot": 166349,
+      "status": "reserved"
     }
   ]
 }
