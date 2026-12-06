@@ -906,6 +906,20 @@
       "published_at": "2026-12-05T22:21:14Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "думать руками",
+      "title_digest": "81140c21b7c143fa724df9fb4cc892b32bdc151a9d60cf22ba4b92475cb1b60a",
+      "text_key": "отделение себя от ручного труда не может быть без потери умственной силы способности понимать истину",
+      "text_digest": "e1f5c57e94b6156f185359ba76d34690b27319f5091ef0154dc91605fc168a42",
+      "photo_sha256": "ae5f8d4017556bddbfcef64fc208c3eb19e27faef5c081198bde119bbec9cc36",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L803-L814",
+      "author": "Ральф Уолдо Эмерсон",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "0508a8e8b479b3da7604caeb9adf6515",
+      "run_id": "47625424611",
+      "slot": 166346,
+      "status": "reserved"
     }
   ]
 }
