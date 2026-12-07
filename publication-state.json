@@ -992,7 +992,11 @@
       "reservation_id": "7088030ab7b99b9bac81060f29d16df3",
       "run_id": "47844763121",
       "slot": 166356,
-      "status": "reserved"
+      "status": "sent",
+      "message_id": 3565,
+      "published_at": "2026-12-07T14:41:07Z",
+      "photo_width": 1254,
+      "photo_height": 1254
     }
   ]
 }
