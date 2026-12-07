@@ -978,6 +978,21 @@
       "published_at": "2026-12-07T03:58:46Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "следы промахов",
+      "title_digest": "dde4d551f2fb2be928daf259cf4df87a214398f305215d6714a753331f505de8",
+      "text_key": "за человеком добившимся успеха стоит тысяча неудач",
+      "text_digest": "002b848b270b876bf6a771b186d5d616fb44b6e0ea034a7eaef45dc7d5a8c09e",
+      "original_digest": "b6c6d75a106af100f4b2e94e5bea33273b716445a632d91e4dd5aec42869f626",
+      "photo_sha256": "407763c0d91de7361007d7cf36e203ebece2cc0dd1259b31a9482c9ee7683a42",
+      "source_url": "https://www.theplayerstribune.com/articles/ray-allen-letter-to-my-younger-self",
+      "author": "Рэй Аллен",
+      "theme": "преодоление неудач",
+      "reservation_id": "7088030ab7b99b9bac81060f29d16df3",
+      "run_id": "47844763121",
+      "slot": 166356,
+      "status": "reserved"
     }
   ]
 }
