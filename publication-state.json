@@ -997,6 +997,20 @@
       "published_at": "2026-12-07T14:41:07Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "найти собственное решение",
+      "title_digest": "a31675b40b5b6e4384fd2606d01621cace83d0252296f5a12dba0913902051ff",
+      "text_key": "я не могу никогда убедить другого человека иначе как только его же собственными мыслями",
+      "text_digest": "0262df6b66715fd39b6475f45aa76eb162db40e05533d88a4e0ff33e64330711",
+      "photo_sha256": "770820e7a924bbc98768ccc3d3f4048e6d6c0a36a9388c3a4af603785865a260",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v44_003_390_Na_kazhdyj_den_Chast_vtoraja.xml#L3455-L3466",
+      "author": "Иммануил Кант",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "eab7916bb5b3f775bef21ad069131084",
+      "run_id": "47981698937",
+      "slot": 166360,
+      "status": "reserved"
     }
   ]
 }
