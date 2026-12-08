@@ -1015,6 +1015,21 @@
       "published_at": "2026-12-08T03:48:50Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "рядом с мастером",
+      "title_digest": "61619218d28c00ac8bd3163e715fd0a3b842362a22e6af7c2d0980e97467d38e",
+      "text_key": "знакомство с теми кем я восхищался и возможность у них учиться дали мне огромное преимущество",
+      "text_digest": "67b0485e7112c1aa13a3bc8c2a227ef42341affb3fa477db42dd477df823a9b9",
+      "original_digest": "5b7874cb86e78a013ed63ed4a2c7a1bb2e31b9f13974972424062cdd92ad3e53",
+      "photo_sha256": "c45fc47b5b1b40277121c083d33f475e2fc62578161d603b9eca7149af1b2ee2",
+      "source_url": "https://news.mit.edu/2013/drew-houstons-commencement-address",
+      "author": "Дрю Хьюстон",
+      "theme": "первый шаг",
+      "reservation_id": "9a3ad260922006edc063519923ae4400",
+      "run_id": "48089993968",
+      "slot": 166364,
+      "status": "reserved"
     }
   ]
 }
