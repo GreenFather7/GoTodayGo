@@ -1053,6 +1053,20 @@
       "published_at": "2026-12-09T01:18:54Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "любопытство без подсказки",
+      "title_digest": "d6e19d9bf1491fdf13cda9d6f9e891c707fb3b5c6b673ce80fcdd39a3d0f4b06",
+      "text_key": "нет ничего святее и производительнее самостоятельной душевной пытливости",
+      "text_digest": "88f5f7e779a90709aadc54114687d4c5f7c08dc09975edd51409bfc5086520bd",
+      "photo_sha256": "5aebbdc0f1ca7fa8b9a862e71da674ea56303ab0369d40b7ad6a4323f9320826",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v45_013_496_Put_zhizni.xml#L17951-L17962",
+      "author": "Ральф Уолдо Эмерсон",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "1a1130813540a9464e989dc594baebc0",
+      "run_id": "48309965496",
+      "slot": 166371,
+      "status": "reserved"
     }
   ]
 }
