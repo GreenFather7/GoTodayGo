@@ -1034,6 +1034,21 @@
       "published_at": "2026-12-08T15:09:25Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "до прихода команды",
+      "title_digest": "6c876304479efb149504fd44589fc5f4dc8b5a264b9679e817b9c7eb594c88e5",
+      "text_key": "быть ролевым игроком значит приходить пораньше и каждый день вкалывать на тренировках",
+      "text_digest": "5940c141df99a8c6673285b2673b5d8ff823499b638aa62d91702f27b08b86b0",
+      "original_digest": "2297337c0b532f5e6867a268ecd10056b780b090b298cc1bedc98200363d9eab",
+      "photo_sha256": "529239820790dfe9a4890654fc9afb2899399fa142be5d4305fece3d4b6c7f06",
+      "source_url": "https://www.theplayerstribune.com/articles/joe-smith-letter-to-my-younger-self",
+      "author": "Джо Смит",
+      "theme": "настойчивость",
+      "reservation_id": "ff8bb161b11c0e4d127636484747876b",
+      "run_id": "48203720730",
+      "slot": 166368,
+      "status": "reserved"
     }
   ]
 }
