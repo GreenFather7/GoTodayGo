@@ -1071,6 +1071,21 @@
       "published_at": "2026-12-09T13:14:06Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "ради чего открывать дело",
+      "title_digest": "b5ca03dd4d581945e0a5067579f9fe7a481b5e395a3f3c4198312648cd3a9ba9",
+      "text_key": "кто начинает лишь ради богатства не преуспеет нужна цель крупнее",
+      "text_digest": "163c9417693a36c112c3213587290d8597bc8d6fa4129299d60095714eb01e41",
+      "original_digest": "a44699f093b730597988284032e8c13cdc77106b4ddfe698774043be6e607a50",
+      "photo_sha256": "866541f20d14577e91e570eec5dc7ec5e31187eea50f7bf40dbddadd0ccf4493",
+      "source_url": "https://github.com/GITenberg/Random-Reminiscences-of-Men-and-Events_17090/blob/master/17090.txt",
+      "author": "Джон Рокфеллер",
+      "theme": "первый шаг",
+      "reservation_id": "66c8166fc60272a0d70a562f3326bffa",
+      "run_id": "48469793579",
+      "slot": 166376,
+      "status": "reserved"
     }
   ]
 }
