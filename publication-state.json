@@ -1090,6 +1090,20 @@
       "published_at": "2026-12-10T04:09:34Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "вторая пара глаз",
+      "title_digest": "82ab177ce81ea4f834632c9d88eaab742ed5d3a798f8ea819bd29fbae35f4074",
+      "text_key": "мы должны благодарить тех которые указывают нам наши недостатки",
+      "text_digest": "9b65320684accf9a5782dc1e9c68c917924d215e512ea8887c946bf906dfeea3",
+      "photo_sha256": "0c24826540c81d069ebf68430a14c4be257ab0a0049f4ed94de4acb06bbd5315",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L3682-L3693",
+      "author": "Блез Паскаль",
+      "theme": "преодоление неудач",
+      "reservation_id": "09aefa4fd08e59a842d049f6fae7f750",
+      "run_id": "48630802498",
+      "slot": 166382,
+      "status": "reserved"
     }
   ]
 }
