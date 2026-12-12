@@ -1145,6 +1145,20 @@
       "published_at": "2026-12-12T03:00:46Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "спокойствие поиска",
+      "title_digest": "ffc1a294eab1067f139fb3ba1ff006138f900506d3af6acd0de1d97f882429a5",
+      "text_key": "не только сама истина дает уверенность но и одно искание ее дает покой",
+      "text_digest": "e2094a18fe9951f2dacb51caaec3899e1484d2c29dd0e59b01344b854d50a30f",
+      "photo_sha256": "ddd70fe29afcd189bcb0f3ac4937e9c8d7c237ce5f4e1b184673f457abc130c5",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L1914-L1925",
+      "author": "Блез Паскаль",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "7cc013790e9459256d8a63bbda113374",
+      "run_id": "49006329045",
+      "slot": 166397,
+      "status": "reserved"
     }
   ]
 }
