@@ -1127,6 +1127,20 @@
       "published_at": "2026-12-11T09:53:07Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "длинная работа",
+      "title_digest": "ecfd4a8b4e49b0f328cb6e2e7810c0bc67d5a29f621180a9eb7257febde4cbc6",
+      "text_key": "то что трудно творить следует делать с великой настойчивостью",
+      "text_digest": "4ce2da3ec94809e173e8791a4578e7538458ac570a6e67e7c0dcfdc75a675732",
+      "photo_sha256": "e7d616712b38c439ab4d4f2bde011ff296338e83a7cfb7a4800b229e81d117c4",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L3863-L3874",
+      "author": "Конфуций",
+      "theme": "настойчивость",
+      "reservation_id": "68694529cf794c766c36669fd4538d49",
+      "run_id": "48922538605",
+      "slot": 166392,
+      "status": "reserved"
     }
   ]
 }
