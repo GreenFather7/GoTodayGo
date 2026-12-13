@@ -1163,6 +1163,21 @@
       "published_at": "2026-12-12T17:51:44Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "что можно убрать",
+      "title_digest": "0e4354a462922526d6fe5fb771334a6d49b5bbdaf9f6ac7c444fb52133bf652c",
+      "text_key": "начните с подходящего изделия и поищите способ убрать из него совершенно бесполезные детали",
+      "text_digest": "62d4fa87ede2bc0ed9f310a90714572ce54a576b62ec91cb8e475e2f8003da45",
+      "original_digest": "dfe1c2c7de4484058ab0b125734c32df1aabf7cda064d9a9ec4cb990df712d34",
+      "photo_sha256": "1681c7c9fb271e0ac80a0e9246b38daf513df31c6bd1cd6e88b14b97ae83c223",
+      "source_url": "https://github.com/GITenberg/My-Life-and-Work_7213/blob/master/7213.txt",
+      "author": "Генри Форд",
+      "theme": "первый шаг",
+      "reservation_id": "669224f2947f43235d8ad2d830bce2bf",
+      "run_id": "49081069553",
+      "slot": 166402,
+      "status": "reserved"
     }
   ]
 }
