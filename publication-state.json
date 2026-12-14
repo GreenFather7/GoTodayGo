@@ -1201,6 +1201,21 @@
       "published_at": "2026-12-13T22:59:39Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "за что уважают",
+      "title_digest": "cb32c7d026e1fff293b8e2a7abb729391a2568b5b95071ff09f654731a2ce0cb",
+      "text_key": "сверстники будут уважать тебя за честность и характер а не за имущество",
+      "text_digest": "0c106587018b69b473872c0f1656dc8012c8b67b5c8ae557374afa3c50bcbcd0",
+      "original_digest": "9c110761080db71b4d1ae0f105da3bef80ee2d991f2ed5053a2aa8298f5f6627",
+      "photo_sha256": "dfdc90c53b9326403f055c08e67403c6dcf2abf0adfafc4fab7521984c98de5b",
+      "source_url": "https://www.theplayerstribune.com/articles/letter-to-my-younger-self-david-robinson",
+      "author": "Дэвид Робинсон",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "db9044cda88c6d3f2649e8506693ff29",
+      "run_id": "49265687790",
+      "slot": 166411,
+      "status": "reserved"
     }
   ]
 }
