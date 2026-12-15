@@ -1220,6 +1220,20 @@
       "published_at": "2026-12-14T10:30:57Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "последний стежок",
+      "title_digest": "e3cae675216dc50a774f7a4326c1e506129d225435ad2fc7e3230dd4d261e0de",
+      "text_key": "будьте внимательны до конца так же как и вначале и вы совершите предпринятое",
+      "text_digest": "6451b2fe28ce106256b6d4e55c2e123c4d844e87bd6582e4cda7696cc8671b7f",
+      "photo_sha256": "68165fa9bc7f90f4450e1939d5a3375d0ef4e29cd2472e6f2dcf70d7b1d52825",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L8349-L8360",
+      "author": "Лао-цзы",
+      "theme": "настойчивость",
+      "reservation_id": "3429c0697c3dd7f1ac8fd86ed05d46db",
+      "run_id": "49492097578",
+      "slot": 166418,
+      "status": "reserved"
     }
   ]
 }
