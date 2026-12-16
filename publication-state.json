@@ -1238,6 +1238,21 @@
       "published_at": "2026-12-15T07:53:46Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "за пределами привычного",
+      "title_digest": "53e24b90ff5141cbc1bce549d9ca4f83c2d1689ea3d765a736018053d7f419f2",
+      "text_key": "главная опасность не в неудаче а в том что тебе станет слишком комфортно",
+      "text_digest": "79b6647a5e2dd0f1076a87d1bfe93cf2421ef54459f6f19877e3c8361c6ce2da",
+      "original_digest": "47cc47a550ad50bd82ebdd4dc4f364102efb333f813e233bbaabfeccdc96494b",
+      "photo_sha256": "43744d3ecc9d9b73c533d8a0ef1c05121ebc702cc718132aa869e799f314bb9c",
+      "source_url": "https://news.mit.edu/2013/drew-houstons-commencement-address",
+      "author": "Дрю Хьюстон",
+      "theme": "смелость",
+      "reservation_id": "117f028a1c2d07cecfdfdefbe7809e13",
+      "run_id": "49709971326",
+      "slot": 166424,
+      "status": "reserved"
     }
   ]
 }
