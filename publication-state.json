@@ -1276,6 +1276,20 @@
       "published_at": "2026-12-16T14:43:02Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "книга которую откроешь первой",
+      "title_digest": "36822bcaa64d71215ae9d9e337017116b22b73b62111e31813178445839123c8",
+      "text_key": "читайте прежде всего лучшие книги а то вы и совсем не успеете прочесть их",
+      "text_digest": "715320addacc07579493c020e9d0c070c4d1ddf8226e4a214c147c8d8aa134c4",
+      "photo_sha256": "65dded18e4ed8fb9025dfb7c2be9c1a1da2b053c908a119b26bd0061de0bd82d",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v44_003_390_Na_kazhdyj_den_Chast_vtoraja.xml#L1886-L1897",
+      "author": "Генри Дэвид Торо",
+      "theme": "первый шаг",
+      "reservation_id": "28c2da6a5e6567bca70de40cb7f78860",
+      "run_id": "49919824245",
+      "slot": 166431,
+      "status": "reserved"
     }
   ]
 }
