@@ -1294,6 +1294,21 @@
       "published_at": "2026-12-16T22:22:24Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "игра во дворе",
+      "title_digest": "6911915f75c1a558aceb40d91466cdb2fa2aa8ceee050d143f6a1dd062865664",
+      "text_key": "когда придут деньги а с ними давление и критика оставайся свободным",
+      "text_digest": "45a23218ba67c0a49abcf584f384cfe19410aaf0241fb5021cfb9ac665c8fb43",
+      "original_digest": "77abb5e361df91ff44e4f8a75923957140fa52fe398e69cb563fa271a2286486",
+      "photo_sha256": "26437d99df55fad5324e8486633884375921f661f42250b1377662d104e4555d",
+      "source_url": "https://www.theplayerstribune.com/articles/letter-to-my-younger-self-ronaldinho",
+      "author": "Роналдиньо",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "ed173690dfca57b4c0aeac5b35ba3fd4",
+      "run_id": "49961079817",
+      "slot": 166432,
+      "status": "reserved"
     }
   ]
 }
