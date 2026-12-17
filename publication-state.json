@@ -1350,6 +1350,20 @@
       "published_at": "2026-12-17T15:36:04Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "мгновение света",
+      "title_digest": "cc245b0b03bb20f8a5765dc0ab8ef327ec9274052aaa16ced6833c3113962b6b",
+      "text_key": "человек живет только в настоящее мгновение",
+      "text_digest": "eddea29beeb577f17d02acfedbd96def92c7ba76a90aa7b05e5b050aa7374fa8",
+      "photo_sha256": "6b71e587b1c5d1b049dc97946e39f9ba5959b431008f3b38757f2763183345ef",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v44_003_390_Na_kazhdyj_den_Chast_vtoraja.xml#L11753-L11764",
+      "author": "Марк Аврелий",
+      "theme": "первый шаг",
+      "reservation_id": "b56b617898f4d59fbcbda52d65a8ff72",
+      "run_id": "50144425779",
+      "slot": 166438,
+      "status": "reserved"
     }
   ]
 }
