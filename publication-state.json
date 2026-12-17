@@ -1331,6 +1331,21 @@
       "published_at": "2026-12-17T08:53:44Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "нагрузка по силам",
+      "title_digest": "a1fae328a2a4fceffb039928f8d9e62eb54039f371a8fbbaf5361baf617b27ae",
+      "text_key": "нагрузка на тренировках должна расти естественно",
+      "text_digest": "bda4172ed1d7eb6cb25549b4b11fa67e7490e03df09065211f8bc5380ad7a14e",
+      "original_digest": "bbf4f70b9a9a5b45e63f39245282d483f411d02d353ec47079cb081b2e20d1cb",
+      "photo_sha256": "4e00df14867e7881576f1ea675e28a5d181c7ecfef0ec8206118f285d384060d",
+      "source_url": "https://worldathletics.org/news/feature/patrick-sang-distance-running-coach-kenya-kipchoge-kamworor-kipyegon",
+      "author": "Патрик Санг",
+      "theme": "постепенность",
+      "reservation_id": "17e4be8913b9407c19a547a53260b4f5",
+      "run_id": "50090325961",
+      "slot": 166436,
+      "status": "reserved"
     }
   ]
 }
