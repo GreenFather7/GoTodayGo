@@ -1475,7 +1475,11 @@
       "reservation_id": "893cf3d5ec9d6f24de376b3b25724fe2",
       "run_id": "50409265866",
       "slot": 166447,
-      "status": "reserved"
+      "status": "sent",
+      "message_id": 3596,
+      "published_at": "2026-12-18T23:19:48Z",
+      "photo_width": 1254,
+      "photo_height": 1254
     }
   ]
 }
