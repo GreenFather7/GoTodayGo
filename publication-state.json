@@ -1425,6 +1425,20 @@
       "published_at": "2026-12-18T08:48:17Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "музыка для себя",
+      "title_digest": "820aa570121865406e395be153cf014e4340c6a7bab110517162258fcee40307",
+      "text_key": "жизнь дана мне не на показ а для того чтобы я жил ею",
+      "text_digest": "1c71f9cb897152504b8d198969092973e9f7bf9c1f4ce73bd1fda06ab24322fe",
+      "photo_sha256": "e09ad102c819b93f35876272b033780313dd7325cd0c9942b0d2c573bf7f906e",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L1064-L1075",
+      "author": "Ральф Уолдо Эмерсон",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "81e365d96ea0944151f32cacf587efe2",
+      "run_id": "50325929609",
+      "slot": 166444,
+      "status": "reserved"
     }
   ]
 }
