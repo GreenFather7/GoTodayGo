@@ -1387,6 +1387,21 @@
       "published_at": "2026-12-17T23:20:49Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "когда пригодится тренировка",
+      "title_digest": "dc4e4bde2c5aa24b79a5cd17fea4d1c59496ead8f823070513e87e2e7f86d522",
+      "text_key": "отрабатывайте удары на тренировках и применяйте их в матчах",
+      "text_digest": "bc8c84b37eeebae8945df7f6969584422b4414e587a2f56efb246bc9ae426cb8",
+      "original_digest": "9b448a3130621d15218e77815838de0d012f5c6585121b813ac94d64c18655c2",
+      "photo_sha256": "815af6decada7aeef9710532f86879a77c97abbc764f12ebbc15fd4aabf1e4fb",
+      "source_url": "https://github.com/GITenberg/The-Art-of-Lawn-Tennis_1451/blob/master/1451.txt",
+      "author": "Билл Тилден",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "902a6b9d5e975f382833642c705da059",
+      "run_id": "50210594912",
+      "slot": 166440,
+      "status": "reserved"
     }
   ]
 }
