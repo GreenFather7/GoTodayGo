@@ -1462,6 +1462,20 @@
       "published_at": "2026-12-18T19:56:28Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "вода для птиц",
+      "title_digest": "c4a7aba4ac34de626f655d1123eb489387d0782d2d0731572534bdf050bf2035",
+      "text_key": "сострадание к животным проистекает из одного источника с добродетельным отношением к человеку",
+      "text_digest": "d2ba99741ad0ee20f0fec2c9dccb6118184c5e649dd7316b10a9b3e6b1230253",
+      "photo_sha256": "fc7ee1466e1258f8f3788557908a5735d0a4fa380774e23aa69c79f0cf035f53",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L10652-L10663",
+      "author": "Артур Шопенгауэр",
+      "theme": "первый шаг",
+      "reservation_id": "893cf3d5ec9d6f24de376b3b25724fe2",
+      "run_id": "50409265866",
+      "slot": 166447,
+      "status": "reserved"
     }
   ]
 }
