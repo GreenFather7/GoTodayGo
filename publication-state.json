@@ -1517,6 +1517,20 @@
       "published_at": "2026-12-19T08:18:32Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "поправить бережно",
+      "title_digest": "8e5e7029151d23cc062219e6f4340da6a4e2d93f1f3faa677093dbd44abe4b07",
+      "text_key": "если ты заметил в ком либо ошибку поправь его кротко и укажи ему в чем он ошибся",
+      "text_digest": "3ba8a477a8d881b9db1c516753db4d2ca4213a552e00ec7832462ee69f8d6e4a",
+      "photo_sha256": "801fc635296dc37163c446da5f33658d69ad1c4915e6286145bbe56a87f8db0a",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L1279-L1290",
+      "author": "Марк Аврелий",
+      "theme": "преодоление неудач",
+      "reservation_id": "74db3f5c2960d605501950fd421c0dcd",
+      "run_id": "50498815331",
+      "slot": 166452,
+      "status": "reserved"
     }
   ]
 }
