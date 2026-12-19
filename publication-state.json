@@ -1554,6 +1554,21 @@
       "published_at": "2026-12-19T18:40:00Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "умение пригодилось",
+      "title_digest": "43c068535ef874db198e4591b04788895f457bd746765e0675ecdd003950f760",
+      "text_key": "стоит чему нибудь научиться и случай применить свои знания не заставит себя ждать",
+      "text_digest": "d88750c5000a395481e5ef57e0b9e4a082c244e76fcea0e19ad775c609fa8d13",
+      "original_digest": "0f3c799c80fd8c9ad87f963e76d310214e51279f0bccaebb54d4e1af9b7a223b",
+      "photo_sha256": "6853ea59c769dce568799cefee24903fba1ba6687ff7f2ed7357358dc76367f6",
+      "source_url": "https://github.com/GITenberg/Autobiography-of-Andrew-Carnegie_17976/blob/master/17976.txt",
+      "author": "Эндрю Карнеги",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "619aad1c550f7b0285311fb143dacbea",
+      "run_id": "50543306135",
+      "slot": 166454,
+      "status": "reserved"
     }
   ]
 }
