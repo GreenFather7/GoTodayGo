@@ -1480,6 +1480,21 @@
       "published_at": "2026-12-18T23:19:48Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "пауза перед ударом",
+      "title_digest": "33a00f91ae7b28730f9b4208443c9db289f640a1f0d984d4fc2396880d2d9a3d",
+      "text_key": "для каждого удачного удара нужны полная уверенность и спокойствие",
+      "text_digest": "9d15dad700bf88f304f105e87c75fe8506babfe465f1ba214506dcae00be5e50",
+      "original_digest": "23820e1825bd72a23802cb5d9202681686d70a39ace05e2677588e57a6b9aa79",
+      "photo_sha256": "d32b94ef081cadb14b80771e2a009ddc2a618763098b0308a10f78740b6736dc",
+      "source_url": "https://github.com/GITenberg/The-Complete-Golfer_28107/blob/master/28107.txt",
+      "author": "Гарри Вардон",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "55e1c9fa0d342a0360d084f5258d0538",
+      "run_id": "50431574059",
+      "slot": 166448,
+      "status": "reserved"
     }
   ]
 }
