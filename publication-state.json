@@ -1499,6 +1499,20 @@
       "published_at": "2026-12-19T02:26:28Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "инструмент ждет",
+      "title_digest": "ff152e5609181e84620e29a6d1bf8e0d5d66cc0c469f24dadf54b49e1768392e",
+      "text_key": "самые выдающиеся дарования губятся праздностью",
+      "text_digest": "8afe2dbe6c7adce2c064d54531b27902705a365c56483f5eb545bd010a45698e",
+      "photo_sha256": "fd3e73ecebe3554286cc2f4737d9667e617019c84200a9dcd5ece2be6494572f",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L8826-L8837",
+      "author": "Мишель де Монтень",
+      "theme": "настойчивость",
+      "reservation_id": "7a0ba464dbf68fd09383e961f3f940e6",
+      "run_id": "50464438772",
+      "slot": 166450,
+      "status": "reserved"
     }
   ]
 }
