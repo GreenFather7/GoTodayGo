@@ -1610,6 +1610,20 @@
       "published_at": "2026-12-20T04:33:26Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "с чего начинается поступок",
+      "title_digest": "5a643928a007b82ca130b5f0388e659613bcebb2c0854d6d84300fa316674143",
+      "text_key": "будьте внимательны к своим мыслям они начало поступков",
+      "text_digest": "f911809a00ac3a7972fc81ab55f45020135bbbbd9ee9f9a63a88f87fc7010f97",
+      "photo_sha256": "9428ea55aca05e247e755840eb3c1f13d194f2967ba95050b78e9cb9d27a0e58",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L4530-L4541",
+      "author": "Лао-цзы",
+      "theme": "первый шаг",
+      "reservation_id": "ec57238ce24dca9484f22a4bb035d7d1",
+      "run_id": "50613128522",
+      "slot": 166459,
+      "status": "reserved"
     }
   ]
 }
