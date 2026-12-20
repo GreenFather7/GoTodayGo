@@ -1665,6 +1665,20 @@
       "published_at": "2026-12-20T19:36:27Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "посмотреть впервые",
+      "title_digest": "c4d13002b48a247096f24657691a426c0b7a2b642da2454d5d1485c1386e49fe",
+      "text_key": "чтобы познать предмет я должен подойти к нему как к чему то совершенно неизвестному",
+      "text_digest": "dc4062227d93d0c5a82c6c8cffb337f5ff8fcb813fea56619d9fe832f1cae31e",
+      "photo_sha256": "698a96edc0738d1485b4c792b2566fb86fdcdd05d60f7599e01d2348752a8458",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L6842-L6853",
+      "author": "Генри Дэвид Торо",
+      "theme": "уверенность в своих силах",
+      "reservation_id": "586aa7727673975b53ae02a10aeecec8",
+      "run_id": "50690961964",
+      "slot": 166463,
+      "status": "reserved"
     }
   ]
 }
