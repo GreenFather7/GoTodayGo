@@ -1647,6 +1647,20 @@
       "published_at": "2026-12-20T15:45:25Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "чужая радость",
+      "title_digest": "8c0c056dee4a04e53d6df0a7cb51eda8f05bc44b6dd57929fd57b60933fe3b3d",
+      "text_key": "стараясь о счастии других мы находим свое собственное",
+      "text_digest": "f51419fc3e87ced79f2143d2565dbaacadef4a293f93952c94a638fa40048c9d",
+      "photo_sha256": "51cdc8d9232744d3195ce6583c1c0417db8e6db53fda101bc91264f5c50e2763",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v40_069_216_Mysli_mudryh_ljudej_na_kazhdyj_den.xml#L3350-L3361",
+      "author": "Платон",
+      "theme": "первый шаг",
+      "reservation_id": "0a5725a0ef7da62254f31cdae384ebdc",
+      "run_id": "50670522645",
+      "slot": 166462,
+      "status": "reserved"
     }
   ]
 }
