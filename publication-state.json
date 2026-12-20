@@ -1573,6 +1573,20 @@
       "published_at": "2026-12-19T21:42:38Z",
       "photo_width": 1254,
       "photo_height": 1254
+    },
+    {
+      "title_key": "привычки меняют сегодня",
+      "title_digest": "cf32c9911a971153d7b8f6677e32f479da859f1cb5da30e7ed91c26789ba2f90",
+      "text_key": "побороть дурные привычки можно только сегодня а не завтра",
+      "text_digest": "be5bbbe3a26b23a824c798cb336f9dbcaa54c9cc777f88e5602c8df241e62c10",
+      "photo_sha256": "4d2edf86aa3c73db7a42d0a93c609c3264ac2870642bee6922d49d8f7de58f8e",
+      "source_url": "https://github.com/tolstoydigital/TEI/blob/91b92a6b6fe77abbf2302e5654c02dc27ecfdb54/texts/works/v43_003_361_Na_kazhdyj_den_Chast_pervaja.xml#L15575-L15586",
+      "author": "Конфуций",
+      "theme": "первый шаг",
+      "reservation_id": "20e758f7c3ecc2a5d4af8e7de13441e7",
+      "run_id": "50556942908",
+      "slot": 166455,
+      "status": "reserved"
     }
   ]
 }
